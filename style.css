@@ -169,6 +169,71 @@ nav{
     width: 100%;
     height: 100%;
 }
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  padding: 2rem;
+  text-align: center;
+  position: relative;
+  color: white;
+  height: 70%;
+  width: 50%;
+}
+.modal-container h2 {
+  margin: 0 0 1rem 0;
+  color: white;
+  border-bottom: 1px solid white;
+  padding-bottom: 0.5rem;
+}
+
+.modal-container p {
+  margin-top: 1rem;
+}
+
+.closebtn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 2rem;
+  background: transparent;
+  border-color: transparent;
+  cursor: pointer;
+  transition: 0.3s;
+  color: red;
+}
+.ing-tbl{
+    grid-area: "Table";
+}
+.cookingText{
+    grid-area:"Text" ;
+    text-align: justify;
+}
+.modalGrid {
+    width: 100%;
+    margin: auto;
+    display: grid;
+    margin-top: 5%;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+        "Table Text";
+    gap: 10px;
+}
+
 @media screen and (max-width: 768px) {
     body{
         background-color: white;
@@ -239,7 +304,11 @@ nav{
     }
 
     .btn-text {
-        display: none; /* hides label on mobile */
+        display: none; 
     }
     
+    .modal-container {
+        height: 70%;
+        width: 100%;
+    }
 }

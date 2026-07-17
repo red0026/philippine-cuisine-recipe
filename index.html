@@ -25,7 +25,7 @@
         <div id="adobo">
             <div class="adobogrid">
                 <img src="img/chicken-adobo-filipino-recipe.jpg" alt= "adobo" class="adoboimg">
-                <button id="adb-btn">Cick here for recipe</button>
+                <button id="adb-btn" onclick="modal('adobo')">Cick here for recipe</button>
                 <div class="pstyle1">
                     <h1>ADOBO</h1>
                     <p>No single external influence shaped Filipino cuisine more profoundly than Spanish colonization. For 380 years (1565-1945), Spain occupied the Philippines, and in that time, Spanish cooking fundamentally altered how Filipinos eat.</p>
@@ -41,7 +41,7 @@
         <div id="sinigang">
             <div class="siniganggrid">
                 <img src="img/7dcb3033f5389ca5e87d6bd74707616e.jpg" alt="sinigang" class="sngimg">
-                <button id="sng-btn">click here for the recipe</button>
+                <button id="sng-btn" onclick="modal('sinigang')">click here for the recipe</button>
                 <div class="pstyle1">
                     <h1>SINIGANG</h1>
                     <p>Sinigang na baboy is a beloved Filipino comfort food known for its tangy, savory, and hearty flavor. The dish is traditionally made with pork, such as pork belly, ribs, shoulder, hocks, or neck bones, simmered in a sour broth flavored with tamarind or other souring agents like kamias, guava, green mango, or calamansi.</p>
@@ -53,6 +53,12 @@
                     type="video/mp4"/>
                 </video>
             </div>
+            <div class="modal-overlay">
+                <div class="modal-container">
+                    <br />
+                    <button class="closebtn" onclick="clsbtn()">x</button>
+                    <div id="card"></div>
+                </div>
 
             </div>
         </div>
