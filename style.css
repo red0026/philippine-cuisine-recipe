@@ -16,6 +16,37 @@ nav{
     border-radius: 5px;
     border-style: dashed;
 }
+#ft{
+    display: grid;
+    grid-template-areas: 
+        "ftext gpic ";
+    grid-template-columns: repeat(4, 1fr);
+    width: 70%;
+    height: 80px;
+    margin: auto;
+    margin-top: 0.5%;
+    margin-bottom: 0.5%;
+    background-color: #90EE90;
+    border-radius: 5px;
+    border-style: double;
+}
+
+#ft-text{
+    grid-area: ftext;
+    margin-top: 10%;
+    margin-left: 10%;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 24px;
+    font-weight: bold;
+
+}
+#gitpic{
+    grid-area: gpic;
+    width: 25%;
+    height: 55%;
+    margin-top: 7%;
+    cursor: pointer;
+}
 .pstyle{
     background-color: lightblue;
     padding: 5%;
@@ -97,6 +128,7 @@ nav{
     
 }
 #img2{
+    cursor: pointer;
     width: 13%;
     height: 100%;
     margin: 0;
@@ -243,6 +275,23 @@ nav{
         width: 95%;
         margin-left: 3%;
         top: 0%;
+    }
+    #ft{
+        width: 95%;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-areas: 
+            "ftext gpic "
+        ;
+    }
+    #ft-text{
+        margin-top: 15%;
+        width: 100%;
+    }
+    #gitpic{
+        margin-left: 20%;
+        margin-top: 12%;
+        height: 50%;
+        width: 40%;
     }
     #container{
         width: 100%;

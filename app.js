@@ -78,3 +78,11 @@ function clsbtn (){
     document.querySelector(".modal-overlay").style.display="none"
     console.log("hello")
 }
+function HOME(){
+    document.querySelector("#img1").scrollIntoView({
+        behavior: "smooth"
+    })
+}
+function git(){
+    window.open("https://github.com/red0026", "_blank")
+}
